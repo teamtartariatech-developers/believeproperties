@@ -131,21 +131,29 @@ const Projects = () => {
   return (
     <div className="min-h-screen bg-white pt-20">
       {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-blue-900 to-blue-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
-              Our 
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-600">
-                Projects
-              </span>
-            </h1>
-            <p className="text-xl text-gray-200 max-w-3xl mx-auto leading-relaxed">
-              Discover our portfolio of exceptional real estate developments across Pune, each designed to create lasting value and memorable experiences.
-            </p>
-          </div>
-        </div>
-      </section>
+      <section
+  className="relative py-20 bg-cover bg-center bg-no-repeat"
+  style={{
+    backgroundImage:
+      "linear-gradient(rgba(56, 189, 248, 0.85), rgba(2, 132, 199, 0.85)), url('https://i.pinimg.com/736x/97/dc/cf/97dccf968218cb711014c0962fb57071.jpg')",
+  }}
+>
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="text-center">
+      <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+        Our
+        <span className="block text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-600">
+          Projects
+        </span>
+      </h1>
+      <p className="text-xl text-gray-200 max-w-3xl mx-auto leading-relaxed">
+        Discover our portfolio of exceptional real estate developments across Pune,
+        each designed to create lasting value and memorable experiences.
+      </p>
+    </div>
+  </div>
+</section>
+
 
       {/* Filter Section */}
       <section className="py-12 bg-gray-50">
@@ -263,7 +271,7 @@ const Projects = () => {
               { number: "2M+", label: "Sq.ft Developed", description: "Land area developed" }
             ].map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="bg-[#CDF5FD] rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
                   <div className="text-4xl font-bold bg-gradient-to-r from-blue-900 to-blue-700 bg-clip-text text-transparent mb-2">
                     {stat.number}
                   </div>
@@ -277,7 +285,7 @@ const Projects = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-900 to-blue-800">
+      <section className="py-20 section-gradient">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold text-white mb-6">
             Ready to Invest in Your Dream Project?

@@ -1,5 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronDown, Phone, ArrowRight, CheckCircle, TrendingUp, Shield, Award, MapPin, Building2, Star } from 'lucide-react';
+import '../index.css';
+
 
 const Home = () => {
   const [activeTestimonial, setActiveTestimonial] = useState(0);
@@ -105,7 +107,7 @@ const Home = () => {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: `linear-gradient(rgba(26, 35, 50, 0.7), rgba(26, 35, 50, 0.5)), url('https://images.pexels.com/photos/1029599/pexels-photo-1029599.jpeg?auto=compress&cs=tinysrgb&w=1920')`
+            backgroundImage: `linear-gradient(rgba(26, 35, 50, 0.7), rgba(26, 35, 50, 0.5)), url('https://i.pinimg.com/1200x/dc/8b/78/dc8b78b92964aa388580d992003fb77f.jpg?auto=compress&cs=tinysrgb&w=1920')`
           }}
         />
         
@@ -230,10 +232,12 @@ const Home = () => {
       </section>
 
       {/* Projects Gallery */}
-      <section className="py-20 bg-gradient-to-br from-blue-900 to-blue-800">
+      <section className="py-20 bg-cover bg-center bg-no-repeat " style={{
+        backgroundImage: " url('https://i.pinimg.com/736x/be/a7/5f/bea75fdc5f4e1e34c0e2505c5688cd1d.jpg')",
+      }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#00A9FF] mb-4">
               Find Your Dream Plots With
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-600">
                 Believe Properties
@@ -291,7 +295,7 @@ const Home = () => {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {achievements.map((stat, index) => (
               <div key={index} className="text-center group">
-                <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                <div className="bg-[#CDF5FD] rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
                   <div className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-900 to-blue-700 bg-clip-text text-transparent mb-2">
                     {stat.number}
                   </div>
@@ -353,7 +357,7 @@ const Home = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-900 to-blue-800">
+      <section className="py-20 bg-gradient-to-r from-sky-400 to-sky-600">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Ready To Invest In Your Future?

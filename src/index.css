@@ -1,3 +1,66 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Theme variables */
+:root {
+  --blue-primary: #1E90FF;        /* Dodger Blue */
+  --blue-light: #87CEFA;          /* Light Sky Blue */
+  --blue-gradient-start: #1E90FF; /* Gradient Start */
+  --blue-gradient-end: #00BFFF;   /* Gradient End */
+  --blue-hover: #0b74da;          /* Darker hover */
+  --text-dark: #1a1a1a;           /* Dark text */
+  --text-light: #ffffff;          /* White text */
+  --gray-light: #f5f5f5;          /* Section background */
+  --gray-medium: #dcdcdc;         /* Border gray */
+}
+
+/* Reusable cards/sections */
+.card-highlight {
+  background-color: var(--blue-light);
+  border-radius: 10px;
+  padding: 20px;
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.section-gradient {
+  background: linear-gradient(135deg, var(--blue-gradient-start), var(--blue-gradient-end));
+  color: var(--text-light);
+  border-radius: 12px;
+}
+
+/* Simple aspect-ratio helpers (no plugin required) */
+.aspect-4-3 {
+  position: relative;
+  width: 100%;
+  padding-top: 75%; /* 3/4 = 75% */
+}
+.aspect-4-3 > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.aspect-16-10 {
+  position: relative;
+  width: 100%;
+  padding-top: 62.5%; /* 10/16 = 62.5% */
+}
+.aspect-16-10 > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Smooth hover utility for icons */
+.icon-card {
+  @apply w-20 h-20 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300;
+}
+
+/* Optional: gentle shadow polish */
+.shadow-xl-soft {
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,.25);
+}

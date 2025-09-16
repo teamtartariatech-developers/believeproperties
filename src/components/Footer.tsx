@@ -101,7 +101,7 @@ const Footer = () => {
           <p className="text-gray-400">
             © 2024 Believe Properties. All rights reserved. 
             <span className="text-blue-400 hover:text-blue-300 cursor-pointer ml-1">
-              Crafted with excellence.
+              powered by Tartaria Technologies
             </span>
           </p>
         </div>

@@ -68,7 +68,10 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-white pt-20">
       {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-blue-900 to-blue-800">
+      <section className="relative py-20 section-gradient "style={{
+    backgroundImage:
+      "linear-gradient(rgba(56, 189, 248, 0.85), rgba(2, 132, 199, 0.85)), url('https://i.pinimg.com/736x/dd/4a/56/dd4a56adbc1b2e7257f185638c483c4c.jpg') ",
+  }} >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">

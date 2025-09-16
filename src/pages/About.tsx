@@ -58,21 +58,28 @@ const About = () => {
   return (
     <div className="min-h-screen bg-white pt-20">
       {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-blue-900 to-blue-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
-              About 
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-600">
-                Believe Properties
-              </span>
-            </h1>
-            <p className="text-xl text-gray-200 max-w-3xl mx-auto leading-relaxed">
-              Building dreams, creating communities, and transforming lives through exceptional real estate solutions in Pune and beyond.
-            </p>
-          </div>
-        </div>
-      </section>
+      <section
+  className="relative py-20 bg-cover bg-center bg-no-repeat"
+  style={{
+    backgroundImage:
+      "linear-gradient(rgba(56, 189, 248, 0.85), rgba(2, 132, 199, 0.85)), url('https://i.pinimg.com/736x/04/98/38/049838b75f1770b916da91f56058bc95.jpg')",
+  }}
+>
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="text-center">
+      <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+        About
+        <span className="block text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-600">
+          Believe Properties
+        </span>
+      </h1>
+      <p className="text-xl text-gray-200 max-w-3xl mx-auto leading-relaxed">
+        Building dreams, creating communities, and transforming lives through
+        exceptional real estate solutions in Pune and beyond.
+      </p>
+    </div>
+  </div>
+</section>
 
       {/* Our Story */}
       <section className="py-20 bg-white">
@@ -113,7 +120,7 @@ const About = () => {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12">
-            <div className="bg-white rounded-2xl p-8 shadow-lg">
+            <div className="bg-[#CDF5FD] rounded-2xl p-8 shadow-lg">
               <div className="w-16 h-16 bg-gradient-to-r from-blue-900 to-blue-700 rounded-xl flex items-center justify-center mb-6">
                 <Target className="w-8 h-8 text-white" />
               </div>
@@ -173,7 +180,7 @@ const About = () => {
               {milestones.map((milestone, index) => (
                 <div key={index} className={`flex items-center ${index % 2 === 0 ? 'flex-row' : 'flex-row-reverse'}`}>
                   <div className={`w-1/2 ${index % 2 === 0 ? 'pr-8 text-right' : 'pl-8 text-left'}`}>
-                    <div className="bg-white rounded-2xl p-6 shadow-lg">
+                    <div className="bg-[#F2F7A1] rounded-2xl p-6 shadow-lg">
                       <div className="text-2xl font-bold text-blue-900 mb-2">{milestone.year}</div>
                       <h3 className="text-xl font-bold text-gray-900 mb-2">{milestone.event}</h3>
                       <p className="text-gray-600">{milestone.description}</p>
@@ -199,7 +206,7 @@ const About = () => {
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {team.map((member, index) => (
-              <div key={index} className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+              <div key={index} className="card-highlight rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
                 <img
                   src={member.image}
                   alt={member.name}
@@ -217,7 +224,7 @@ const About = () => {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-20 bg-gradient-to-br from-blue-900 to-blue-800">
+      <section className="py-20 section-gradient">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-white mb-4">Why Choose Believe Properties?</h2>
@@ -225,10 +232,10 @@ const About = () => {
               We're not just building properties; we're building relationships and communities that last a lifetime.
             </p>
           </div>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-3 gap-8 ">
             {[
               {
-                icon: <TrendingUp className="w-8 h-8" />,
+                icon: <TrendingUp className="w-8 h-8 " />,
                 title: "Proven Track Record",
                 description: "Over 18 successful projects and 2000+ satisfied customers speak for our reliability."
               },
@@ -243,12 +250,12 @@ const About = () => {
                 description: "Rigorous quality checks and premium materials ensure lasting value."
               }
             ].map((item, index) => (
-              <div key={index} className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center">
+              <div key={index} className="bg-[#CDF5FD] rounded-2xl p-8 text-center">
                 <div className="w-16 h-16 bg-gradient-to-r from-yellow-500 to-yellow-600 rounded-xl flex items-center justify-center text-white mx-auto mb-6">
                   {item.icon}
                 </div>
-                <h3 className="text-xl font-bold text-white mb-4">{item.title}</h3>
-                <p className="text-gray-200 leading-relaxed">{item.description}</p>
+                <h3 className="text-xl font-bold text-black mb-4">{item.title}</h3>
+                <p className="text-[#00A9FF] leading-relaxed">{item.description}</p>
               </div>
             ))}
           </div>
